@@ -2,11 +2,11 @@ body {
     border: 10px solid greenyellow;
     margin: 0;
     padding: 10px;
+    background-color: pink;
     background-image: url(./Background.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    background-color: pink;
     box-sizing: border-box;
 }
 
@@ -140,4 +140,5 @@ form {
 li {
     font-size: larger;
     margin-left: 100px;
+
 }
